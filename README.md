@@ -4,6 +4,7 @@ Final-year Robotics & Automation Engineering student at GEC Gandhinagar (GTU). I
 
 | Selected work | What it demonstrates |
 | --- | --- |
+| [DogBot](https://github.com/AamilAsaiyed/engineering-project-archive/tree/main/projects/dogbot-esp32-tinyml) | Offline keyword spotting and dual-core ESP32 firmware for a four-servo robot. |
 | [Magnetic Tactile Sensing Array](https://github.com/AamilAsaiyed/magnetic-tactile-sensing-array) | Four-channel Hall acquisition, material characterization, and live contact visualization. |
 | [Engineering Project Archive](https://github.com/AamilAsaiyed/engineering-project-archive) | Balancing and navigation competition robots, LEAP Hand vision control, and other prototypes. |
 
