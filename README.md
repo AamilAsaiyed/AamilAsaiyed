@@ -7,7 +7,7 @@
 
 I’m a final-year **Robotics & Automation Engineering** student at Government Engineering College, Gandhinagar (GTU), with a minor in **IoT**. I build physical prototypes at the intersection of embedded hardware and robot intelligence: sensing contact, interpreting inputs on-device, and turning them into controlled motion. My work ranges from ESP32 firmware and bench characterization to competition robots that have to perform on a real track.
 
-[Portfolio](https://black-start-648116.framer.app/) · [LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/)
+[Portfolio](https://aamilali.framer.website/) · [LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/)
 
 ## Projects
 
@@ -42,4 +42,4 @@ The project pages distinguish work with released source from engineering write-u
 
 ## Contact
 
-For hands-on robotics product development, embedded sensing, or controls work, reach me on [LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/) or through my [portfolio](https://black-start-648116.framer.app/).
+For hands-on robotics product development, embedded sensing, or controls work, reach me on [LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/) or through my [portfolio](https://aamilali.framer.website/).
