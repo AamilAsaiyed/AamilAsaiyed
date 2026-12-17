@@ -22,9 +22,9 @@ I’m a final-year **Robotics & Automation Engineering** student at Government E
 - **[Autonomous Maze-Solving Robot](https://github.com/AamilAsaiyed/autonomous-maze-solving-robot)** · Reactive wall sensing and junction decisions on a differential-drive competition robot.
 - **[LEAP Hand: Vision-Driven Gesture Control](https://github.com/AamilAsaiyed/leap-hand-vision-control)** · Motor and singularity testing on an IIT Gandhinagar platform; webcam gestures mapped to finger poses.
 - **[Multi-Sensor Fire Suppression System](https://github.com/AamilAsaiyed/esp32-fire-suppression-system)** · Academic prototype combining environmental sensing, pump actuation and remote alerts.
-- **[AQI 2.0: Wireless Air Quality Monitor](https://github.com/AamilAsaiyed/engineering-project-archive#aqi-20)** · Portable sensor monitor with its own Wi-Fi access point and a local browser dashboard.
-- **[Wi-Fi-Controlled Time-Based Irrigation](https://github.com/AamilAsaiyed/engineering-project-archive#wi-fi-controlled-irrigation)** · Schedules solenoid-valve actuation over Wi-Fi without claiming closed-loop watering.
-- **[Automated Writing Machine](https://github.com/AamilAsaiyed/engineering-project-archive#automated-writing-machine)** · Two-axis pen plotter coordinating stepper motion with a servo pen lift.
+- **[AQI 2.0: Wireless Air Quality Monitor](https://github.com/AamilAsaiyed/aqi-2-esp32-hotspot-monitor)** · Portable sensor monitor with its own Wi-Fi access point and a local browser dashboard.
+- **[Wi-Fi-Controlled Time-Based Irrigation](https://github.com/AamilAsaiyed/esp8266-wifi-irrigation)** · Schedules solenoid-valve actuation over Wi-Fi without claiming closed-loop watering.
+- **[Automated Writing Machine](https://github.com/AamilAsaiyed/arduino-automated-writing-machine)** · Two-axis pen plotter coordinating stepper motion with a servo pen lift.
 
 The project pages distinguish work with released source from engineering write-ups. LEAP Hand was built on the platform provided at IIT Gandhinagar.
 
