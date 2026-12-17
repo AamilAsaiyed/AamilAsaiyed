@@ -7,7 +7,7 @@
 
 Final-year **Robotics & Automation Engineering** student at GEC Gandhinagar (GTU), with a minor in **IoT**. I work at the intersection of embedded hardware and robot intelligence: sensing, perception, control, and physical interaction. I’m looking to build autonomous robots that can work in changing, unstructured environments.
 
-[![Projects](https://img.shields.io/badge/Projects-40566D?style=flat-square&logo=github&logoColor=white)](#projects) [![Portfolio](https://img.shields.io/badge/Portfolio-276059?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://aamilali.framer.website/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/) [![Resume](https://img.shields.io/badge/Resume-7551A5?style=flat-square&logo=readme&logoColor=white)](https://framerusercontent.com/assets/I12NaxJSOa7uiBb0tHvW2xEAkO0.pdf) [![Linktree](https://img.shields.io/badge/Linktree-285E42?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/Aamilali)
+[▦ Projects](#projects) · [↗ Portfolio](https://aamilali.framer.website/) · [LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/) · [Resume](https://framerusercontent.com/assets/I12NaxJSOa7uiBb0tHvW2xEAkO0.pdf) · [Linktree](https://linktr.ee/Aamilali)
 
 ## Highlights
 
