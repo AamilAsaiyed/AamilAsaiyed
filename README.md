@@ -13,14 +13,14 @@ I’m a final-year **Robotics & Automation Engineering** student at Government E
 
 ### Firmware and bench evidence
 
-- **[DogBot: Offline Voice-Controlled TinyML Quadruped](https://github.com/AamilAsaiyed/engineering-project-archive/tree/main/projects/dogbot-esp32-tinyml)** · Dual-core offline keyword spotting with a calibrated four-servo motion controller, ultrasonic reflex and microphone fallback.
+- **[DogBot: Offline Voice-Controlled Quadruped](https://github.com/AamilAsaiyed/engineering-project-archive/tree/main/projects/dogbot-esp32-tinyml)** · Dual-core offline keyword spotting with a calibrated four-servo motion controller, ultrasonic reflex and microphone fallback.
 - **[Magnetic Tactile Sensing Array](https://github.com/AamilAsaiyed/magnetic-tactile-sensing-array)** · Four-channel tactile acquisition, silicone vs. sponge bench characterization, and real-time 3D contact visualization.
 
 ### Competition, training and other builds
 
 - **[Self-Balancing Line-Following Robot](https://github.com/AamilAsaiyed/self-balancing-line-follower)** · Two-wheel pitch control and IR steering; 1st place at LAKSHYA 2.0.
 - **[Autonomous Maze-Solving Robot](https://github.com/AamilAsaiyed/autonomous-maze-solving-robot)** · Reactive wall sensing and junction decisions on a differential-drive competition robot.
-- **[LEAP Hand: Vision-Driven Gesture Control](https://github.com/AamilAsaiyed/leap-hand-vision-control)** · Motor and singularity testing on an IIT Gandhinagar platform; webcam gestures mapped to finger poses.
+- **[LEAP Hand: Vision-Driven Gesture Control](https://github.com/AamilAsaiyed/leap-hand-vision-control)** · OpenCV/MediaPipe webcam classification with rock-paper-scissors counter-gesture selection. Separate motor checks used IIT Gandhinagar’s LEAP platform; no motor bridge is published.
 - **[Multi-Sensor Fire Suppression System](https://github.com/AamilAsaiyed/esp32-fire-suppression-system)** · Academic prototype combining environmental sensing, pump actuation and remote alerts.
 - **[AQI 2.0: Wireless Air Quality Monitor](https://github.com/AamilAsaiyed/aqi-2-esp32-hotspot-monitor)** · Portable sensor monitor with its own Wi-Fi access point and a local browser dashboard.
 - **[Wi-Fi-Controlled Time-Based Irrigation](https://github.com/AamilAsaiyed/esp8266-wifi-irrigation)** · Schedules solenoid-valve actuation over Wi-Fi without claiming closed-loop watering.
