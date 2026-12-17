@@ -1,13 +1,45 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/robotics-banner-dark.svg">
+  <img alt="Robotics and automation portfolio banner" src="./assets/robotics-banner-light.svg">
+</picture>
+
 # Aamilali Saiyed
 
-Final-year Robotics & Automation Engineering student at GEC Gandhinagar (GTU). I build and test embedded systems for physical robots, with a focus on sensing, control and real-world behavior.
+I’m a final-year **Robotics & Automation Engineering** student at Government Engineering College, Gandhinagar (GTU), with a minor in **IoT**. I build physical prototypes at the intersection of embedded hardware and robot intelligence: sensing contact, interpreting inputs on-device, and turning them into controlled motion. My work ranges from ESP32 firmware and bench characterization to competition robots that have to perform on a real track.
 
-| Selected work | What it demonstrates |
-| --- | --- |
-| [DogBot](https://github.com/AamilAsaiyed/engineering-project-archive/tree/main/projects/dogbot-esp32-tinyml) | Offline keyword spotting and dual-core ESP32 firmware for a four-servo robot. |
-| [Magnetic Tactile Sensing Array](https://github.com/AamilAsaiyed/magnetic-tactile-sensing-array) | Four-channel Hall acquisition, material characterization, and live contact visualization. |
-| [Engineering Project Archive](https://github.com/AamilAsaiyed/engineering-project-archive) | Balancing and navigation competition robots, LEAP Hand vision control, and other prototypes. |
+[Portfolio](https://black-start-648116.framer.app/) · [LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/)
 
-**Tools and methods:** ESP32, C/C++, Python, FreeRTOS, Edge Impulse, Hall/IMU sensing, PID and OpenCV.
+## Projects
 
-[Portfolio](https://aamilali.framer.website/) · [LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/)
+### Firmware and bench evidence
+
+- **[DogBot: Offline Voice-Controlled TinyML Quadruped](https://github.com/AamilAsaiyed/engineering-project-archive/tree/main/projects/dogbot-esp32-tinyml)** · Dual-core offline keyword spotting with a calibrated four-servo motion controller, ultrasonic reflex and microphone fallback.
+- **[Magnetic Tactile Sensing Array](https://github.com/AamilAsaiyed/magnetic-tactile-sensing-array)** · Four-channel tactile acquisition, silicone vs. sponge bench characterization, and real-time 3D contact visualization.
+
+### Competition, training and other builds
+
+- **[Self-Balancing Line-Following Robot](https://github.com/AamilAsaiyed/self-balancing-line-follower)** · Two-wheel pitch control and IR steering; 1st place at LAKSHYA 2.0.
+- **[Autonomous Maze-Solving Robot](https://github.com/AamilAsaiyed/autonomous-maze-solving-robot)** · Reactive wall sensing and junction decisions on a differential-drive competition robot.
+- **[LEAP Hand: Vision-Driven Gesture Control](https://github.com/AamilAsaiyed/leap-hand-vision-control)** · Motor and singularity testing on an IIT Gandhinagar platform; webcam gestures mapped to finger poses.
+- **[Multi-Sensor Fire Suppression System](https://github.com/AamilAsaiyed/esp32-fire-suppression-system)** · Academic prototype combining environmental sensing, pump actuation and remote alerts.
+- **[AQI 2.0: Wireless Air Quality Monitor](https://github.com/AamilAsaiyed/engineering-project-archive#aqi-20)** · Portable sensor monitor with its own Wi-Fi access point and a local browser dashboard.
+- **[Wi-Fi-Controlled Time-Based Irrigation](https://github.com/AamilAsaiyed/engineering-project-archive#wi-fi-controlled-irrigation)** · Schedules solenoid-valve actuation over Wi-Fi without claiming closed-loop watering.
+- **[Automated Writing Machine](https://github.com/AamilAsaiyed/engineering-project-archive#automated-writing-machine)** · Two-axis pen plotter coordinating stepper motion with a servo pen lift.
+
+The project pages distinguish work with released source from engineering write-ups. LEAP Hand was built on the platform provided at IIT Gandhinagar.
+
+## Skills
+
+- **Embedded systems:** C/C++, ESP32, Arduino, FreeRTOS, I²S audio, ADC acquisition, PWM, and serial instrumentation.
+- **Control and actuation:** PID tuning, complementary filtering, servo calibration, two-wheel stabilization, and stepper motion.
+- **Sensing and perception:** Hall-effect tactile sensing, ultrasonic and IR sensing, Python visualization, OpenCV, and Edge Impulse.
+- **Prototyping and testing:** hardware integration, fault isolation, measurement logs, and experiments that document limitations.
+
+## Distinctions
+
+- **1st place, Gujarat State**, Autonomous Mobile Robotics, IndiaSkills 2025–26.
+- **1st place, LAKSHYA 2.0**, self-balancing line-following robot, L.D. College of Engineering.
+
+## Contact
+
+For hands-on robotics product development, embedded sensing, or controls work, reach me on [LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/) or through my [portfolio](https://black-start-648116.framer.app/).
