@@ -5,11 +5,11 @@
 
 # Aamilali Saiyed
 
-I’m a final-year **Robotics & Automation Engineering** student at Government Engineering College, Gandhinagar (GTU), with a minor in **IoT**. I build physical prototypes at the intersection of embedded hardware and robot intelligence: sensing contact, interpreting inputs on-device, and turning them into controlled motion. My work ranges from ESP32 firmware and bench characterization to competition robots that have to perform on a real track.
+Final-year **Robotics & Automation Engineering** student at GEC Gandhinagar (GTU), with a minor in **IoT**. I work at the intersection of embedded hardware and robot intelligence: sensing, perception, control, and physical interaction. I’m looking to build autonomous robots that can work in changing, unstructured environments.
 
-[🌐 Portfolio](https://aamilali.framer.website/) · [◈ Projects](#projects) · [🔗 LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/)
+[![Projects](https://img.shields.io/badge/Projects-40566D?style=flat-square&logo=github&logoColor=white)](#projects) [![Portfolio](https://img.shields.io/badge/Portfolio-276059?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://aamilali.framer.website/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/) [![Resume](https://img.shields.io/badge/Resume-7551A5?style=flat-square&logo=readme&logoColor=white)](https://framerusercontent.com/assets/I12NaxJSOa7uiBb0tHvW2xEAkO0.pdf) [![Linktree](https://img.shields.io/badge/Linktree-285E42?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/Aamilali)
 
-## Distinctions
+## Highlights
 
 - **1st Place, Gujarat State (Gold)** · Autonomous Mobile Robotics, IndiaSkills 2025–26. Also placed first at district level and advanced to West Regionals.
 - **1st Place, LAKSHYA 2.0** · Self-Balancing Line-Following Robot, L.D. College of Engineering.
@@ -37,6 +37,8 @@ I’m a final-year **Robotics & Automation Engineering** student at Government E
 - **[Wi-Fi-Controlled Time-Based Irrigation](https://github.com/AamilAsaiyed/esp8266-wifi-irrigation)** · Schedules solenoid-valve actuation over Wi-Fi without claiming closed-loop watering.
 - **[Automated Writing Machine](https://github.com/AamilAsaiyed/arduino-automated-writing-machine)** · Two-axis pen plotter coordinating stepper motion with a servo pen lift.
 
+- **[Obstacle-Avoiding Robot](https://github.com/AamilAsaiyed/Obstacle-Avoiding-Robot)** · Earlier C++ robotics project.
+
 Each project page identifies what is documented and what source is available. The LEAP Hand platform was provided at IIT Gandhinagar.
 
 ## Skills
@@ -48,4 +50,4 @@ Each project page identifies what is documented and what source is available. Th
 
 ## Contact
 
-[Portfolio](https://aamilali.framer.website/) · [LinkedIn](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/) · [Linktree](https://linktr.ee/Aamilali)
+[![Linktree](https://img.shields.io/badge/Linktree-285E42?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/Aamilali) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aamil-ali-saiyed-6ab99728b/) [![Instagram](https://img.shields.io/badge/Instagram-A53773?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/_aamil_saiyed_) [![Snapchat](https://img.shields.io/badge/Snapchat-EDD74A?style=flat-square&logo=snapchat&logoColor=white)](https://www.snapchat.com/add/aamil_04)
