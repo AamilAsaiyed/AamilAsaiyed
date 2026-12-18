@@ -18,7 +18,7 @@ Final-year **Robotics & Automation Engineering** student at GEC Gandhinagar (GTU
 
 ### Firmware & bench experiments
 
-- **[DogBot: Offline Voice-Controlled Quadruped](https://github.com/AamilAsaiyed/engineering-project-archive/tree/main/projects/dogbot-esp32-tinyml)** · Dual-core offline keyword spotting with a calibrated four-servo motion controller, ultrasonic reflex and microphone fallback.
+- **[DogBot: Offline Voice-Controlled Quadruped](https://github.com/AamilAsaiyed/dogbot-esp32-tinyml)** · Dual-core offline keyword spotting with a calibrated four-servo motion controller, ultrasonic reflex and microphone fallback.
 - **[Magnetic Tactile Sensing Array](https://github.com/AamilAsaiyed/magnetic-tactile-sensing-array)** · Four-channel tactile acquisition, silicone vs. sponge bench characterization, and real-time 3D contact visualization.
 
 ### Competition robots
@@ -37,7 +37,6 @@ Final-year **Robotics & Automation Engineering** student at GEC Gandhinagar (GTU
 - **[Wi-Fi-Controlled Time-Based Irrigation](https://github.com/AamilAsaiyed/esp8266-wifi-irrigation)** · Schedules solenoid-valve actuation over Wi-Fi without claiming closed-loop watering.
 - **[Automated Writing Machine](https://github.com/AamilAsaiyed/arduino-automated-writing-machine)** · Two-axis pen plotter coordinating stepper motion with a servo pen lift.
 
-- **[Obstacle-Avoiding Robot](https://github.com/AamilAsaiyed/Obstacle-Avoiding-Robot)** · Earlier C++ robotics project.
 
 Each project page identifies what is documented and what source is available. The LEAP Hand platform was provided at IIT Gandhinagar.
 
